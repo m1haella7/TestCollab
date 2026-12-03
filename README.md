@@ -9,3 +9,4 @@ Echipa: Mihaela ?i Elevul B — varianta A.
 Echipa: Mihaela and Alexandru.
 >>>>>>> origin/conflict-b
 
+Linie adaugata de Plesca Anastasia (Elev B).
